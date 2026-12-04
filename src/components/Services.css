@@ -1,0 +1,500 @@
+
+/* =========================================
+   PHYSIO PARTNERS — SERVICES SECTION
+========================================= */
+
+.pp-services {
+  position: relative;
+  width: 100%;
+  padding: 120px 5.5% 110px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 5% 12%,
+      rgba(211, 235, 224, 0.48),
+      transparent 32%
+    ),
+    #f7faf7;
+  color: #073f36;
+}
+
+.pp-services-container {
+  width: 100%;
+  max-width: 1720px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.pp-services-heading {
+  max-width: 850px;
+  margin: 0 auto 72px;
+  text-align: center;
+}
+
+.pp-services-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 22px;
+  color: #ad3453;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.8px;
+}
+
+.pp-services-eyebrow-line {
+  width: 32px;
+  height: 1.5px;
+  background: #ad3453;
+}
+
+.pp-services-heading h2 {
+  margin: 0;
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(48px, 5.2vw, 76px);
+  font-weight: 700;
+  letter-spacing: -2px;
+  line-height: 1.02;
+}
+
+.pp-services-heading h2 span {
+  display: block;
+  color: #ad3453;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.pp-services-heading p {
+  max-width: 660px;
+  margin: 24px auto 0;
+  color: #60736c;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SERVICES GRID — 4 LARGE CARDS PER ROW
+========================================= */
+
+.pp-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 24px;
+  align-items: stretch;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.pp-service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(6, 72, 62, 0.09);
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(13, 58, 47, 0.05);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.pp-service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(173, 52, 83, 0.25);
+  box-shadow: 0 22px 45px rgba(13, 58, 47, 0.12);
+}
+
+/* =========================================
+   SERVICE IMAGE
+========================================= */
+
+.pp-service-image {
+  position: relative;
+  width: 100%;
+  height: 245px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #e3eee7;
+}
+
+.pp-service-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 45, 37, 0.08) 0%,
+    transparent 40%,
+    rgba(5, 45, 37, 0.18) 100%
+  );
+}
+
+.pp-service-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.pp-service-card:hover .pp-service-image img {
+  transform: scale(1.07);
+}
+
+/* IMAGE NUMBER */
+
+.pp-service-number {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 16px;
+  min-width: 40px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0 10px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #06483e;
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  backdrop-filter: blur(8px);
+}
+
+/* IMAGE ARROW */
+
+.pp-service-image-arrow {
+  position: absolute;
+  z-index: 2;
+  right: 16px;
+  bottom: 16px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #06483e;
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease,
+    background 0.35s ease;
+}
+
+.pp-service-card:hover .pp-service-image-arrow {
+  transform: rotate(45deg);
+  color: #ffffff;
+  background: #ad3453;
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.pp-service-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+  padding: 26px 23px 23px;
+}
+
+.pp-service-content h3 {
+  min-height: 58px;
+  margin: 0;
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(25px, 2vw, 30px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.pp-service-content p {
+  min-height: 76px;
+  margin: 13px 0 25px;
+  color: #687870;
+  font-family: "Manrope", sans-serif;
+  font-size: 16;
+  font-weight: 500;
+  line-height: 1.85;
+}
+
+/* =========================================
+   BOOK NOW BUTTON
+========================================= */
+
+.pp-service-book {
+  width: 100%;
+  min-height: 47px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding: 0 17px;
+  border: 1px solid rgba(6, 72, 62, 0.15);
+  border-radius: 50px;
+  background: #f4f8f5;
+  color: #06483e;
+  text-decoration: none;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.pp-service-book svg {
+  transition: transform 0.3s ease;
+}
+
+.pp-service-book:hover {
+  border-color: #06483e;
+  background: #06483e;
+  color: #ffffff;
+}
+
+.pp-service-book:hover svg {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.pp-services-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 65px;
+  padding: 32px 38px;
+  border: 1px solid rgba(6, 72, 62, 0.1);
+  border-radius: 22px;
+  background: #edf5ef;
+}
+
+.pp-services-bottom-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #ad3453;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.pp-services-bottom p {
+  margin: 0;
+  color: #16473e;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.pp-services-bottom p span {
+  color: #ad3453;
+  font-weight: 800;
+}
+
+/* CONTACT BUTTON */
+
+.pp-services-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 51px;
+  flex-shrink: 0;
+  padding: 0 25px;
+  border-radius: 50px;
+  background: #06483e;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.pp-services-contact:hover {
+  transform: translateY(-3px);
+  background: #ad3453;
+}
+
+/* =========================================
+   LAPTOP — 4 COLUMNS
+========================================= */
+
+@media (max-width: 1450px) {
+  .pp-services {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .pp-services-grid {
+    gap: 25px 18px;
+  }
+
+  .pp-service-image {
+    height: 215px;
+  }
+
+  .pp-service-content {
+    padding: 23px 19px 20px;
+  }
+
+  .pp-service-content h3 {
+    font-size: 26px;
+  }
+}
+
+/* =========================================
+   TABLET — 2 COLUMNS
+========================================= */
+
+@media (max-width: 1050px) {
+  .pp-services {
+    padding: 95px 5%;
+  }
+
+  .pp-services-heading {
+    margin-bottom: 55px;
+  }
+
+  .pp-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .pp-service-image {
+    height: 250px;
+  }
+
+  .pp-service-content {
+    padding: 25px 23px 22px;
+  }
+
+  .pp-service-content h3 {
+    min-height: auto;
+    font-size: 29px;
+  }
+
+  .pp-service-content p {
+    min-height: 65px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE — 1 COLUMN
+========================================= */
+
+@media (max-width: 600px) {
+  .pp-services {
+    padding: 75px 5%;
+  }
+
+  .pp-services-heading {
+    margin-bottom: 40px;
+  }
+
+  .pp-services-eyebrow {
+    gap: 9px;
+    font-size: 9px;
+    letter-spacing: 1.8px;
+  }
+
+  .pp-services-eyebrow-line {
+    width: 22px;
+  }
+
+  .pp-services-heading h2 {
+    font-size: clamp(43px, 10vw, 57px);
+    letter-spacing: -1px;
+  }
+
+  .pp-services-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pp-services-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .pp-service-image {
+    height: 240px;
+  }
+
+  .pp-service-content {
+    padding: 22px 20px 20px;
+  }
+
+  .pp-service-content h3 {
+    font-size: 28px;
+  }
+
+  .pp-service-content p {
+    min-height: auto;
+    margin: 12px 0 22px;
+    font-size: 12px;
+  }
+
+  .pp-service-book {
+    min-height: 45px;
+  }
+
+  .pp-services-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 38px;
+    padding: 24px;
+  }
+
+  .pp-services-contact {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-service-card,
+  .pp-service-image img,
+  .pp-service-image-arrow,
+  .pp-service-book,
+  .pp-service-book svg,
+  .pp-services-contact {
+    transition: none;
+  }
+}

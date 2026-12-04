@@ -1,0 +1,359 @@
+
+/* =========================================
+   TESTIMONIALS — ROOT
+========================================= */
+
+.pp-testimonials {
+  position: relative;
+  width: 100%;
+  padding: 110px 0 90px;
+  overflow: hidden;
+  background: #f7faf7;
+  color: #073f36;
+}
+
+.pp-testimonials-container {
+  width: 90%;
+  max-width: 1720px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.pp-testimonials-heading {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.pp-testimonials-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 21px;
+  color: #ad3453;
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.7px;
+}
+
+.pp-testimonials-eyebrow span {
+  width: 31px;
+  height: 1.5px;
+  background: #ad3453;
+}
+
+.pp-testimonials-heading h2 {
+  margin: 0;
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(48px, 5.2vw, 76px);
+  font-weight: 700;
+  letter-spacing: -2px;
+  line-height: 1.02;
+}
+
+.pp-testimonials-heading h2 span {
+  display: block;
+  color: #ad3453;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.pp-testimonials-heading p {
+  max-width: 620px;
+  margin: 22px auto 0;
+  color: #60736c;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* =========================================
+   MARQUEE
+========================================= */
+
+.pp-testimonial-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 15px 0 30px;
+}
+
+.pp-testimonial-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  gap: 24px;
+  animation: pp-testimonial-scroll 45s linear infinite;
+  will-change: transform;
+}
+
+.pp-testimonial-marquee:hover .pp-testimonial-track {
+  animation-play-state: paused;
+}
+
+/* INFINITE SCROLL */
+
+@keyframes pp-testimonial-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 12px));
+  }
+}
+
+/* =========================================
+   TESTIMONIAL CARD
+========================================= */
+
+.pp-testimonial-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 370px;
+  min-height: 265px;
+  padding: 27px;
+  box-sizing: border-box;
+  border: 1px solid rgba(6, 72, 62, 0.1);
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(13, 58, 47, 0.05);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.pp-testimonial-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(173, 52, 83, 0.25);
+  box-shadow: 0 17px 38px rgba(13, 58, 47, 0.1);
+}
+
+/* CARD TOP */
+
+.pp-testimonial-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.pp-testimonial-quote-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf5ef;
+  color: #06483e;
+}
+
+.pp-testimonial-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ad3453;
+}
+
+/* TESTIMONIAL TEXT */
+
+.pp-testimonial-text {
+  flex: 1;
+  margin: 0 0 25px;
+  color: #52675e;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* AUTHOR */
+
+.pp-testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(6, 72, 62, 0.09);
+}
+
+.pp-testimonial-avatar {
+  width: 41px;
+  height: 41px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf5ef;
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pp-testimonial-author h3 {
+  margin: 0 0 4px;
+  color: #06483e;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.pp-testimonial-author span {
+  color: #87938c;
+  font-family: "Manrope", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* =========================================
+   BOTTOM MESSAGE
+========================================= */
+
+.pp-testimonials-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 32px;
+  padding: 0 5%;
+}
+
+.pp-testimonials-footer span {
+  width: 48px;
+  height: 1px;
+  background: rgba(173, 52, 83, 0.4);
+}
+
+.pp-testimonials-footer p {
+  margin: 0;
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 23px;
+  font-style: italic;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .pp-testimonials {
+    padding: 90px 0 75px;
+  }
+
+  .pp-testimonial-card {
+    width: 340px;
+    min-height: 260px;
+  }
+
+  .pp-testimonial-track {
+    gap: 18px;
+    animation-duration: 40s;
+  }
+
+  @keyframes pp-testimonial-scroll {
+    to {
+      transform: translateX(calc(-50% - 9px));
+    }
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .pp-testimonials {
+    padding: 75px 0 65px;
+  }
+
+  .pp-testimonials-container {
+    width: 90%;
+  }
+
+  .pp-testimonials-heading {
+    margin-bottom: 35px;
+  }
+
+  .pp-testimonials-eyebrow {
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .pp-testimonials-eyebrow span {
+    width: 20px;
+  }
+
+  .pp-testimonials-heading h2 {
+    font-size: clamp(43px, 10vw, 56px);
+    letter-spacing: -1px;
+  }
+
+  .pp-testimonials-heading p {
+    font-size: 12px;
+  }
+
+  .pp-testimonial-card {
+    width: 290px;
+    min-height: 255px;
+    padding: 22px;
+    border-radius: 19px;
+  }
+
+  .pp-testimonial-track {
+    gap: 15px;
+    animation-duration: 35s;
+  }
+
+  @keyframes pp-testimonial-scroll {
+    to {
+      transform: translateX(calc(-50% - 7.5px));
+    }
+  }
+
+  .pp-testimonial-text {
+    font-size: 11px;
+  }
+
+  .pp-testimonials-footer {
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .pp-testimonials-footer span {
+    width: 20px;
+  }
+
+  .pp-testimonials-footer p {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-testimonial-track {
+    animation: none;
+    transform: none;
+  }
+
+  .pp-testimonial-card {
+    transition: none;
+  }
+}

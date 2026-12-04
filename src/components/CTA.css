@@ -1,0 +1,281 @@
+
+/* =========================================
+   CTA SECTION
+========================================= */
+
+.pp-cta-section {
+  position: relative;
+  width: 100%;
+  padding: 90px 5%;
+  background: #f7faf7;
+  overflow: hidden;
+}
+
+.pp-cta-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   CTA CARD
+========================================= */
+
+.pp-cta-card {
+  position: relative;
+  min-height: 490px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 75px 8%;
+  border-radius: 38px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 49, 41, 0.97) 0%,
+      rgba(5, 49, 41, 0.90) 43%,
+      rgba(5, 49, 41, 0.48) 100%
+    ),
+    url("/images/cta.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.pp-cta-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(5, 48, 40, 0.24),
+      rgba(5, 48, 40, 0.05)
+    );
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.pp-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  color: #ffffff;
+}
+
+.pp-cta-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+
+  color: #d8b9a6;
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+}
+
+.pp-cta-eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 1px;
+  background: #d8b9a6;
+}
+
+.pp-cta-content h2 {
+  margin: 0;
+  color: #ffffff;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(44px, 5.3vw, 72px);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -1.8px;
+}
+
+.pp-cta-content h2 span {
+  color: #e0c3b0;
+  font-style: italic;
+}
+
+.pp-cta-content p {
+  max-width: 530px;
+  margin: 25px 0 32px;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.pp-cta-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.pp-cta-actions a {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 24px;
+
+  border-radius: 50px;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.pp-cta-primary {
+  color: #073f36;
+  background: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.pp-cta-primary:hover {
+  transform: translateY(-3px);
+  background: #e8eee9;
+}
+
+.pp-cta-secondary {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.pp-cta-secondary:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+}
+
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
+.pp-cta-bottom-note {
+  position: absolute;
+  right: 8%;
+  bottom: 42px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: rgba(255, 255, 255, 0.76);
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+}
+
+.pp-cta-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d8b9a6;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .pp-cta-section {
+    padding: 65px 5%;
+  }
+
+  .pp-cta-card {
+    min-height: 500px;
+    padding: 60px 7% 100px;
+    border-radius: 28px;
+
+    background:
+      linear-gradient(
+        90deg,
+        rgba(5, 49, 41, 0.94),
+        rgba(5, 49, 41, 0.75)
+      ),
+      url("/images/cta.png");
+
+    background-size: cover;
+    background-position: center;
+  }
+
+  .pp-cta-content h2 {
+    font-size: clamp(43px, 9vw, 60px);
+  }
+
+  .pp-cta-content p {
+    font-size: 13px;
+  }
+
+  .pp-cta-bottom-note {
+    right: auto;
+    left: 7%;
+    bottom: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pp-cta-section {
+    padding: 50px 4%;
+  }
+
+  .pp-cta-card {
+    min-height: 520px;
+    padding: 48px 7% 110px;
+    border-radius: 23px;
+  }
+
+  .pp-cta-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.6px;
+  }
+
+  .pp-cta-content h2 {
+    font-size: 43px;
+  }
+
+  .pp-cta-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .pp-cta-actions a {
+    width: 100%;
+  }
+
+  .pp-cta-bottom-note {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-cta-actions a {
+    transition: none;
+  }
+}

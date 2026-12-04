@@ -1,0 +1,205 @@
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.pp-footer {
+  position: relative;
+  width: 100%;
+  padding: 65px 5% 25px;
+  background: #f7faf7;
+  color: #073f36;
+}
+
+.pp-footer-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   MAIN FOOTER
+========================================= */
+
+.pp-footer-main {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr;
+  gap: 70px;
+  padding-bottom: 55px;
+}
+
+/* =========================================
+   BRAND
+========================================= */
+
+.pp-footer-logo {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 17px;
+    transform: translateY(-35px);
+}
+
+.pp-footer-logo img {
+  display: block;
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+}
+
+.pp-footer-brand p {
+  max-width: 350px;
+  margin: 0;
+
+  color: #687970;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.pp-footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.pp-footer-links h4 {
+  margin: 8px 0 9px;
+
+  color: #073f36;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.pp-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #687970;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.pp-footer-links a:hover {
+  color: #ad3453;
+}
+
+/* =========================================
+   BOTTOM BAR
+========================================= */
+
+.pp-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding-top: 22px;
+  border-top: 1px solid rgba(7, 63, 54, 0.13);
+}
+
+.pp-footer-bottom p,
+.pp-footer-bottom a {
+  margin: 0;
+
+  color: #849189;
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.pp-footer-bottom a {
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.pp-footer-bottom a:hover {
+  color: #ad3453;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .pp-footer {
+    padding: 55px 6% 24px;
+  }
+
+  .pp-footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 30px;
+  }
+
+  .pp-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .pp-footer-brand p {
+    max-width: 450px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .pp-footer {
+    padding: 45px 6% 22px;
+  }
+
+  .pp-footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 15px;
+    padding-bottom: 35px;
+  }
+
+  .pp-footer-logo {
+    font-size: 30px;
+  }
+
+  .pp-footer-brand p {
+    font-size: 12px;
+  }
+
+  .pp-footer-links {
+    gap: 12px;
+  }
+
+  .pp-footer-links h4 {
+    font-size: 12px;
+  }
+
+  .pp-footer-links a {
+    font-size: 11px;
+  }
+
+  .pp-footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pp-footer-bottom p,
+  .pp-footer-bottom a {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-footer-links a,
+  .pp-footer-bottom a {
+    transition: none;
+  }
+}

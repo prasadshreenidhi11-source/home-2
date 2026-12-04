@@ -23,16 +23,12 @@ function HeroSection() {
 
   return (
     <main className="pp-hero">
-      <video
-        className="pp-hero-video"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-      >
-        <source src="/videos/hero.mp4" type="video/mp4" />
-      </video>
+     <img
+  className="pp-hero-video"
+  src="/images/hero.jpg"
+  alt=""
+  aria-hidden="true"
+/>
 
       <div className="pp-hero-overlay" />
 

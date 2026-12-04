@@ -15,7 +15,7 @@ function App() {
       <WhyChooseUs />
       <Testimonials />
       <Locations />
-      <Locations />
+     
 <CTA />
 <Footer />
     </>

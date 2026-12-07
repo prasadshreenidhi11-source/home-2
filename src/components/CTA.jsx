@@ -4,7 +4,7 @@ import "./CTA.css";
 
 function CTA() {
   return (
-    <section className="pp-cta-section">
+    <section className="pp-cta-section" id="booking">
       <div className="pp-cta-container">
         <div className="pp-cta-card">
           <div className="pp-cta-overlay" />

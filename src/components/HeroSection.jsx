@@ -40,12 +40,38 @@ function HeroSection() {
         </a>
 
         <nav className={`pp-nav ${menuOpen ? "nav-open" : ""}`}>
-          <a href="#home" onClick={() => setMenuOpen(false)}>Nav</a>
-          <a href="#mobility" onClick={() => setMenuOpen(false)}>Mobility</a>
-          <a href="#resources" onClick={() => setMenuOpen(false)}>Resources</a>
+          <a href="#services" onClick={() => setMenuOpen(false)}>Services</a>
+          <a href="#blog" onClick={() => setMenuOpen(false)}>Blog</a>
+          <a href="#testimonials" onClick={() => setMenuOpen(false)}>Testimonials</a>
+          <a href="#why-choose-us" onClick={() => setMenuOpen(false)}>Why Choose Us</a>
         </nav>
 
         <div className="pp-header-actions">
+          <div className="pp-header-socials">
+            <a
+              href="#facebook"
+              className="pp-social-link"
+              aria-label="Facebook"
+              onClick={(e) => e.preventDefault()}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12c0-5.523-4.477-10-10-10z" />
+              </svg>
+            </a>
+            <a
+              href="#instagram"
+              className="pp-social-link"
+              aria-label="Instagram"
+              onClick={(e) => e.preventDefault()}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+          <span className="pp-header-divider" aria-hidden="true" />
           <a href="#login" className="login-link">Login</a>
           <a href="#booking" className="header-book">
             Book Now <ArrowRight size={19} />

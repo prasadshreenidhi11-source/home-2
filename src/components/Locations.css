@@ -12,9 +12,9 @@
 .pp-locations {
   position: relative;
   width: 100%;
-  padding: 120px 5.5% 100px;
+  padding: 60px 5.5%;
   overflow: hidden;
-  background: #f7faf7;
+  background: transparent;
   color: #073f36;
   isolation: isolate;
 }
@@ -718,7 +718,7 @@
 
 @media (max-width: 850px) {
   .pp-locations {
-    padding: 90px 5%;
+    padding: 50px 5%;
   }
 
   .pp-locations-intro {
@@ -786,7 +786,7 @@
 
 @media (max-width: 600px) {
   .pp-locations {
-    padding: 75px 5%;
+    padding: 40px 5%;
   }
 
   .pp-locations-intro {

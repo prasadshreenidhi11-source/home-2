@@ -6,9 +6,9 @@
 .pp-testimonials {
   position: relative;
   width: 100%;
-  padding: 110px 0 90px;
+  padding: 60px 0 40px;
   overflow: hidden;
-  background: #f7faf7;
+  background: transparent;
   color: #073f36;
 }
 
@@ -251,7 +251,7 @@
 
 @media (max-width: 900px) {
   .pp-testimonials {
-    padding: 90px 0 75px;
+    padding: 50px 0 35px;
   }
 
   .pp-testimonial-card {
@@ -277,7 +277,7 @@
 
 @media (max-width: 600px) {
   .pp-testimonials {
-    padding: 75px 0 65px;
+    padding: 40px 0 30px;
   }
 
   .pp-testimonials-container {

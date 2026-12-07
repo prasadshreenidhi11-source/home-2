@@ -6,15 +6,14 @@
 .pp-choose {
   position: relative;
   width: 100%;
-  padding: 115px 5% 100px;
+  padding: 60px 5%;
   overflow: hidden;
   background:
     radial-gradient(
       circle at 50% 48%,
       rgba(211, 235, 224, 0.5),
       transparent 38%
-    ),
-    #f7faf7;
+    );
   color: #073f36;
 }
 
@@ -359,7 +358,7 @@
 
 @media (max-width: 950px) {
   .pp-choose {
-    padding: 90px 5%;
+    padding: 50px 5%;
   }
 
   .pp-choose-heading {
@@ -407,7 +406,7 @@
 
 @media (max-width: 600px) {
   .pp-choose {
-    padding: 75px 5%;
+    padding: 40px 5%;
   }
 
   .pp-choose-eyebrow {

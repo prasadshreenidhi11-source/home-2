@@ -6,8 +6,8 @@
 .pp-cta-section {
   position: relative;
   width: 100%;
-  padding: 90px 5%;
-  background: #f7faf7;
+  padding: 60px 5%;
+  background: transparent;
   overflow: hidden;
 }
 
@@ -31,17 +31,19 @@
   padding: 75px 8%;
   border-radius: 38px;
 
-  background:
-    linear-gradient(
-      90deg,
-      rgba(5, 49, 41, 0.97) 0%,
-      rgba(5, 49, 41, 0.90) 43%,
-      rgba(5, 49, 41, 0.48) 100%
-    ),
-    url("/images/cta.png");
+background:
+  linear-gradient(
+    90deg,
+    rgba(15, 76, 60, 0.90) 0%,
+    rgba(45, 105, 80, 0.78) 28%,
+    rgba(105, 155, 125, 0.42) 48%,
+    rgba(168, 205, 187, 0.08) 62%,
+    rgba(168, 205, 187, 0) 72%
+  ),
+  url("/images/cta.png");
 
-  background-size: cover;
-  background-position: center;
+background-size: cover;
+background-position: center;
 }
 
 /* =========================================
@@ -52,13 +54,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-
-  background:
-    linear-gradient(
-      135deg,
-      rgba(5, 48, 40, 0.24),
-      rgba(5, 48, 40, 0.05)
-    );
+  background: transparent;
 }
 
 /* =========================================
@@ -205,7 +201,7 @@
 
 @media (max-width: 768px) {
   .pp-cta-section {
-    padding: 65px 5%;
+    padding: 50px 5%;
   }
 
   .pp-cta-card {
@@ -213,16 +209,18 @@
     padding: 60px 7% 100px;
     border-radius: 28px;
 
-    background:
-      linear-gradient(
-        90deg,
-        rgba(5, 49, 41, 0.94),
-        rgba(5, 49, 41, 0.75)
-      ),
-      url("/images/cta.png");
+   background:
+  linear-gradient(
+    90deg,
+    rgba(15, 76, 60, 0.92) 0%,
+    rgba(45, 105, 80, 0.78) 45%,
+    rgba(105, 155, 125, 0.38) 75%,
+    rgba(168, 205, 187, 0.05) 100%
+  ),
+  url("/images/cta.png");
 
-    background-size: cover;
-    background-position: center;
+background-size: cover;
+background-position: center;
   }
 
   .pp-cta-content h2 {
@@ -242,7 +240,7 @@
 
 @media (max-width: 480px) {
   .pp-cta-section {
-    padding: 50px 4%;
+    padding: 40px 4%;
   }
 
   .pp-cta-card {

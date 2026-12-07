@@ -1,4 +1,3 @@
-
 import { ArrowUpRight } from "lucide-react";
 import "./Footer.css";
 
@@ -7,11 +6,20 @@ function Footer() {
     <footer className="pp-footer">
       <div className="pp-footer-container">
 
+        {/* CTA strip */}
+        <div className="pp-footer-cta">
+          <h3>Ready to move better? Let’s get you started.</h3>
+          <a href="#contact" className="pp-footer-btn">
+            Book an Appointment
+            <ArrowUpRight size={18} />
+          </a>
+        </div>
+
         <div className="pp-footer-main">
           <div className="pp-footer-brand">
             <a href="#home" className="pp-footer-logo">
-  <img src="/images/logo.svg" alt="Physio Partners" />
-</a>
+              <img src="/images/logo.svg" alt="Physio Partners" />
+            </a>
 
             <p>
               Helping you move better, feel stronger and live

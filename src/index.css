@@ -21,6 +21,14 @@ html {
   scroll-behavior: smooth;
 }
 
+#services,
+#blog,
+#testimonials,
+#why-choose-us,
+#booking {
+  scroll-margin-top: 110px;
+}
+
 body {
   margin: 0;
   min-width: 320px;

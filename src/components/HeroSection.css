@@ -7,7 +7,7 @@
   width: 100%;
   min-height: 100vh;
   min-height: 100svh;
-  isolation: isolate;
+  padding-top: 108px;
   overflow: hidden;
   background: #f7faf7;
   color: #073f36;
@@ -48,14 +48,25 @@
 ========================================= */
 
 .pp-header {
-  position: relative;
-  z-index: 20;
-  width: 100%;
-  height: 122px;
-  padding: 0 6.7%;
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: calc(100% - 5%);
+  max-width: 1640px;
+  height: 84px;
+  padding: 0 28px 0 36px;
+  display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 30px rgba(6, 72, 62, 0.08);
 }
 
 .pp-brand {
@@ -66,9 +77,9 @@
 
 .pp-brand img {
   display: block;
-  width: 285px;
+  width: 220px;
   max-width: 100%;
-  height: 65px;
+  height: 68px;
   object-fit: contain;
   object-position: left center;
 }
@@ -77,7 +88,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 49px;
+  gap: 36px;
+  white-space: nowrap;
 }
 
 .pp-nav a,
@@ -99,7 +111,36 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 32px;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.pp-header-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pp-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #103d35;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.pp-social-link:hover {
+  color: #ad3856;
+  transform: translateY(-2px);
+}
+
+.pp-header-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(16, 61, 53, 0.18);
 }
 
 .header-book {
@@ -400,15 +441,15 @@
 
 @media (max-width: 1100px) {
   .pp-header {
-    padding: 0 4%;
+    padding: 0 22px;
   }
 
   .pp-brand img {
-    width: 260px;
+    width: 185px;
   }
 
   .pp-nav {
-    gap: 25px;
+    gap: 20px;
   }
 
   .pp-nav a,
@@ -456,6 +497,7 @@
 @media (max-width: 760px) {
   .pp-hero {
     min-height: 100svh;
+    padding-top: 90px;
   }
 
   .pp-hero-video {
@@ -472,10 +514,13 @@
   }
 
   .pp-header {
-    height: 85px;
+    top: 12px;
+    width: calc(100% - 6%);
+    height: 70px;
     display: flex;
     justify-content: space-between;
-    padding: 0 6%;
+    padding: 0 18px;
+    border-radius: 999px;
   }
 
   @media (max-width: 760px) {
@@ -497,9 +542,9 @@
   .pp-nav {
     display: none;
     position: absolute;
-    top: 76px;
-    left: 5%;
-    right: 5%;
+    top: 80px;
+    left: 0;
+    right: 0;
     padding: 22px;
     flex-direction: column;
     align-items: stretch;

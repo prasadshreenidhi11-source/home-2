@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   ArrowRight,
@@ -7,10 +6,10 @@ import {
   Activity,
   ShieldCheck,
   Users,
-  
   Leaf,
   Menu,
   X,
+  ChevronDown,
 } from "lucide-react";
 import "./HeroSection.css";
 
@@ -20,6 +19,7 @@ import "./HeroSection.css";
 
 function HeroSection() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
 
   return (
     <main className="pp-hero">
@@ -42,7 +42,75 @@ function HeroSection() {
         </a>
 
         <nav className={`pp-nav ${menuOpen ? "nav-open" : ""}`}>
-          <a href="#services" onClick={() => setMenuOpen(false)}>Services</a>
+          
+<div
+  className={`pp-nav-services ${servicesOpen ? "services-open" : ""}`}
+  onMouseEnter={() => {
+    if (window.innerWidth > 760) setServicesOpen(true);
+  }}
+  onMouseLeave={() => {
+    if (window.innerWidth > 760) setServicesOpen(false);
+  }}
+>
+  <button
+    type="button"
+    className="pp-nav-services-trigger"
+    onClick={() => {
+      if (window.innerWidth <= 760) {
+        setServicesOpen((prev) => !prev);
+      }
+    }}
+    aria-expanded={servicesOpen}
+  >
+    Services
+    <ChevronDown className="services-chevron" size={16} strokeWidth={2} />
+  </button>
+
+  <div className="pp-mega-menu">
+    <div className="pp-mega-menu-heading">
+      <span>WHAT WE OFFER</span>
+      <h3>Explore Our Services</h3>
+      <p>
+        Personalised care to help you move better and live healthier.
+      </p>
+    </div>
+
+    <div className="pp-mega-menu-grid">
+      {[
+        "Rehabilitation",
+        "Chest Physiotherapy",
+        "NDIS Services",
+        "Home and Mobile Health",
+        "Cardiac Rehabilitation",
+        "Pulmonary Rehabilitation",
+        "Pelvic Floor Rehabilitation",
+        "Oncology Prehabilitation",
+        "Orthopaedic Rehabilitation",
+        "Neurological Rehabilitation",
+        "Pain Management",
+        "Hydrotherapy",
+        "Home Visit Physiotherapy",
+        "Telehealth",
+        "Medicare Plans",
+      ].map((service, index) => (
+        <div className="pp-mega-menu-item" key={service}>
+          <span className="pp-mega-number">
+            {String(index + 1).padStart(2, "0")}
+          </span>
+          <span>{service}</span>
+        </div>
+      ))}
+    </div>
+
+    <div className="pp-mega-menu-footer">
+      <span>15 specialised services. One partner in care.</span>
+      <span className="pp-mega-footer-accent">
+        Your wellbeing matters.
+      </span>
+    </div>
+  </div>
+</div>
+
           <a href="#blog" onClick={() => setMenuOpen(false)}>Blog</a>
           <a href="#testimonials" onClick={() => setMenuOpen(false)}>Testimonials</a>
           <a href="#why-choose-us" onClick={() => setMenuOpen(false)}>Why Choose Us</a>

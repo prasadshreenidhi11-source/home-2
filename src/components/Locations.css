@@ -217,14 +217,14 @@
 .pp-branch-count strong {
   color: #06483e;
   font-family: "Manrope", sans-serif;
-  font-size: 12px;
+  font-size: 17px;
   font-weight: 800;
 }
 
 .pp-branch-count > div span {
   color: #829087;
   font-family: "Manrope", sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
 }
 
@@ -635,7 +635,7 @@
   margin: 0;
   color: #75847b;
   font-family: "Manrope", sans-serif;
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.6;
 }
@@ -656,7 +656,7 @@
   margin-top: 45px;
   color: #ad3453;
   font-family: "Manrope", sans-serif;
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 2px;
   text-align: center;

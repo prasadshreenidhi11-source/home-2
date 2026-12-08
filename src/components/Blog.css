@@ -578,3 +578,27 @@
 .pp-blog-card.is-active::before {
   opacity: 0 !important;
 }
+/* =========================================
+   DEFAULT COLLAPSED CARD GREEN OVERLAY
+========================================= */
+
+.pp-blog-card {
+  border-radius: 28px;
+}
+
+.pp-blog-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: rgba(67, 115, 89, 0.96);
+  opacity: 1;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.pp-blog-card:hover::before,
+.pp-blog-card.is-active::before {
+  opacity: 0;
+}

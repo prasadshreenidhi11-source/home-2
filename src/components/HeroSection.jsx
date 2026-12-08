@@ -31,6 +31,8 @@ function HeroSection() {
 />
 
       <div className="pp-hero-overlay" />
+      <div className="pp-hero-fade" />
+      
 
      
 

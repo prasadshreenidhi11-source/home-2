@@ -21,7 +21,36 @@
   font-family: "Manrope", sans-serif;
   text-align: left;
 }
+/* =========================================
+   TOP FADE — HERO TO ABOUT TRANSITION
+========================================= */
 
+.pp-about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+  z-index: 0;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to bottom,
+    #f7faf7 0%,
+    rgba(247, 250, 247, 0.85) 20%,
+    rgba(247, 250, 247, 0.55) 45%,
+    rgba(247, 250, 247, 0.22) 75%,
+    transparent 100%
+  );
+}
+
+/* Keep all About content above the fade */
+
+.pp-about__container {
+  position: relative;
+  z-index: 1;
+}
 .pp-about__container {
   width: 100%;
   max-width: 1720px;
@@ -399,6 +428,9 @@
   .pp-about {
     padding: 56px 5% 40px;
   }
+  .pp-about::before {
+  height: 150px;
+}
 
   .pp-about__container {
     gap: 23px;

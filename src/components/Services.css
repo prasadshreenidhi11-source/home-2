@@ -156,27 +156,7 @@
   transform: scale(1.07);
 }
 
-/* IMAGE NUMBER */
 
-.pp-service-number {
-  position: absolute;
-  z-index: 2;
-  top: 16px;
-  left: 16px;
-  min-width: 40px;
-  height: 34px;
-  display: grid;
-  place-items: center;
-  padding: 0 10px;
-  border: 1px solid rgba(255, 255, 255, 0.6);
-  border-radius: 30px;
-  background: rgba(255, 255, 255, 0.92);
-  color: #06483e;
-  font-family: "Manrope", sans-serif;
-  font-size: 11px;
-  font-weight: 800;
-  backdrop-filter: blur(8px);
-}
 
 /* IMAGE ARROW */
 
@@ -256,7 +236,7 @@
   color: #06483e;
   text-decoration: none;
   font-family: "Manrope", sans-serif;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 800;
   transition:
     background 0.3s ease,

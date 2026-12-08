@@ -6,7 +6,7 @@
 .pp-services {
   position: relative;
   width: 100%;
-  padding: 90px 5.5% 60px;
+  padding: 60px 5.5%;
   overflow: hidden;
   background:
     radial-gradient(
@@ -378,7 +378,7 @@
 
 @media (max-width: 1050px) {
   .pp-services {
-    padding: 70px 5% 50px;
+    padding: 50px 5%;
   }
 
   .pp-services-heading {
@@ -415,7 +415,7 @@
 
 @media (max-width: 600px) {
   .pp-services {
-    padding: 56px 5% 40px;
+    padding: 40px 5%;
   }
 
   .pp-services-heading {

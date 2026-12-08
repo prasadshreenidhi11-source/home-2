@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Preloader from "./components/Preloader";
 import HeroSection from "./components/HeroSection";
+import AboutSection from "./components/AboutSection";
 import Services from "./components/Services";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Testimonials from "./components/Testimonials";
@@ -20,6 +21,7 @@ function App() {
       {showPreloader && <Preloader onFinish={() => setShowPreloader(false)} />}
       <HeroSection />
       <div className="pp-page-bg">
+        <AboutSection/>
         <Services />
         <WhyChooseUs />
         <Testimonials />

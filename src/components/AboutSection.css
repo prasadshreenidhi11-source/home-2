@@ -1,0 +1,487 @@
+
+/* =========================================
+   PHYSIO PARTNERS — ABOUT SECTION
+========================================= */
+
+.pp-about {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 90px 5.5% 60px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 5% 12%,
+      rgba(211, 235, 224, 0.48),
+      transparent 32%
+    );
+
+  color: #06483e;
+  font-family: "Manrope", sans-serif;
+  text-align: left;
+}
+
+.pp-about__container {
+  width: 100%;
+  max-width: 1720px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  grid-template-areas:
+    "content media"
+    ". actions";
+
+  align-items: center;
+  column-gap: 64px;
+  row-gap: 22px;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.pp-about__content {
+  grid-area: content;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.pp-about__intro {
+  width: 100%;
+}
+
+/* EYEBROW */
+
+.pp-about__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-bottom: 22px;
+
+  color: #ad3453;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2.8px;
+  text-transform: uppercase;
+}
+
+.pp-about__label svg {
+  width: 16px;
+  height: 16px;
+  color: #ad3453;
+}
+
+/* HEADING */
+
+.pp-about__heading {
+  max-width: 720px;
+  margin: 0 0 25px;
+
+  color: #06483e;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(43px, 4.4vw, 66px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -1.5px;
+}
+
+.pp-about__heading-accent {
+  color: #ad3453;
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* DESCRIPTION */
+
+.pp-about__details {
+  width: 100%;
+}
+
+.pp-about__description {
+  max-width: 600px;
+  margin: 0 0 16px;
+
+  color: #60736c;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.pp-about__supporting {
+  max-width: 580px;
+  margin: 0 0 30px;
+
+  color: #687870;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.85;
+}
+
+/* =========================================
+   DISCOVER BUTTON
+========================================= */
+
+.pp-about__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  min-height: 50px;
+  padding: 6px 7px 6px 23px;
+
+  border: 1px solid transparent;
+  border-radius: 50px;
+
+  background: #06483e;
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.pp-about__cta:hover {
+  background: #ad3453;
+  transform: translateY(-3px);
+}
+
+.pp-about__cta-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: #ffffff;
+  color: #06483e;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.pp-about__cta:hover .pp-about__cta-circle {
+  color: #ad3453;
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   VIDEO
+========================================= */
+
+.pp-about__media {
+  grid-area: media;
+  min-width: 0;
+  width: 100%;
+}
+
+.pp-about__video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  overflow: hidden;
+  border: 1px solid rgba(6, 72, 62, 0.08);
+  border-radius: 22px;
+
+  background: #e3eee7;
+  box-shadow: 0 18px 45px rgba(13, 58, 47, 0.10);
+
+  opacity: 0;
+  transform: translateY(18px) scale(0.98);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.pp-about.is-visible .pp-about__video-frame {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.pp-about__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================
+   ACTION CARDS — BELOW VIDEO
+========================================= */
+
+.pp-about__actions {
+  grid-area: actions;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  min-width: 0;
+}
+
+.pp-about__action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+
+  min-width: 0;
+  padding: 17px 14px;
+
+  border: 1px solid rgba(6, 72, 62, 0.09);
+  border-radius: 17px;
+
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(13, 58, 47, 0.06);
+
+  text-decoration: none;
+
+  opacity: 0;
+  transform: translateY(16px);
+
+  transition:
+    opacity 0.55s ease var(--stagger, 0ms),
+    transform 0.55s ease var(--stagger, 0ms),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.pp-about.is-visible .pp-about__action {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pp-about__action:hover {
+  border-color: rgba(173, 52, 83, 0.25);
+  box-shadow: 0 16px 36px rgba(13, 58, 47, 0.12);
+  transform: translateY(-4px);
+}
+
+/* ACTION ICON */
+
+.pp-about__action-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+
+  border-radius: 12px;
+  background: #edf5ef;
+  color: #06483e;
+}
+
+/* ACTION TEXT */
+
+.pp-about__action-body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pp-about__action-title {
+  color: #06483e;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pp-about__action-desc {
+  color: #687870;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.pp-about__action-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  margin-top: 5px;
+
+  color: #ad3453;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* =========================================
+   TABLET — HEADING / VIDEO / CONTENT
+========================================= */
+
+@media (max-width: 1080px) {
+
+  .pp-about {
+    padding: 75px 5% 50px;
+  }
+
+  .pp-about__container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "intro"
+      "media"
+      "details"
+      "actions";
+
+    gap: 28px;
+  }
+
+  /* Allow the heading and details to become
+     separate grid items around the video */
+
+  .pp-about__content {
+    display: contents;
+  }
+
+  .pp-about__intro {
+    grid-area: intro;
+    max-width: 850px;
+  }
+
+  .pp-about__heading {
+    max-width: 850px;
+    margin-bottom: 0;
+    font-size: clamp(45px, 6vw, 62px);
+  }
+
+  .pp-about__media {
+    grid-area: media;
+    width: 100%;
+  }
+
+  .pp-about__video-frame {
+    max-width: 850px;
+    margin: 0 auto;
+  }
+
+  .pp-about__details {
+    grid-area: details;
+    max-width: 850px;
+  }
+
+  .pp-about__actions {
+    grid-area: actions;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .pp-about__action {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .pp-about {
+    padding: 56px 5% 40px;
+  }
+
+  .pp-about__container {
+    gap: 23px;
+  }
+
+  .pp-about__label {
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .pp-about__heading {
+    font-size: clamp(39px, 10vw, 53px);
+    letter-spacing: -0.8px;
+    line-height: 1.04;
+  }
+
+  .pp-about__video-frame {
+    aspect-ratio: 16 / 10;
+    border-radius: 18px;
+  }
+
+  .pp-about__description {
+    margin-bottom: 13px;
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .pp-about__supporting {
+    margin-bottom: 23px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .pp-about__cta {
+    min-height: 46px;
+    padding-left: 18px;
+    font-size: 11px;
+  }
+
+  .pp-about__cta-circle {
+    width: 33px;
+    height: 33px;
+  }
+
+  .pp-about__actions {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .pp-about__action {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+    border-radius: 16px;
+  }
+
+  .pp-about__action-title {
+    font-size: 13px;
+  }
+
+  .pp-about__action-desc {
+    font-size: 11px;
+  }
+
+  .pp-about__action-cta {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pp-about__video-frame,
+  .pp-about__action,
+  .pp-about__cta,
+  .pp-about__cta-circle {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
